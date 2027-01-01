@@ -1,1 +1,5 @@
-vendor/agent-canon/ROOT_AGENTS.md
+@~/agent-canon/ROOT_AGENTS.md
+
+# リポジトリ固有指示
+
+目的・実行方法はREADME.md。実際に実行した版・設定・手順と必要な結果を同じ再現資料に記録する。固定コミットや文書文言の一致で実行を拒否する検査、短い作業の分割ログは作らない。
