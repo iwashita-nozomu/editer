@@ -5,11 +5,7 @@ ci:
 
 ci-quick: ci
 
-# 旧CIジョブ用の互換名。専用の規約ゲートは廃止済み。
-agent-canon-pr-check fresh-clone-check:
-	@echo "廃止済みの旧AgentCanonチェック"
-
-.PHONY: ci ci-quick agent-canon-pr-check fresh-clone-check
+.PHONY: ci ci-quick
 .PHONY: docker-build-check docker-build-check-host-docker docker-run devcontainer-render docker-shell docker-jupyter docker-codex docker-codex-host-docker
 
 # Docker イメージ build 可否の確認
