@@ -3836,4 +3836,3 @@ project_template_push=origin/main
 - `2026-04-23 23:11 JST | implementation | request_clause_ids: R-C1,R-C2,R-N1 | refs: README.md | next: run docs validation`
 - `2026-04-23 23:15 JST | validation | request_clause_ids: R-E2 | refs: python3 -m pytest tests/tools/test_check_bootstrap_docs.py -q --tb=short, make docs-check | next: resolve pre-existing carryover diff, then commit/push README task`
 - `2026-04-23 23:20 JST | carryover-resolved | request_clause_ids: U-C1 | refs: project_template commit 1f942e9, agent-canon commit 6596c35 | next: finalize README task artifacts and push the repo-local README change`
-
